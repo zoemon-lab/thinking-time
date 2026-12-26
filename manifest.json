@@ -1,0 +1,27 @@
+{
+  "name": "シンキングタイム｜段階タイマー",
+  "short_name": "シンキングタイム",
+  "description": "「ひとりで考える3分→ペアで2分→全体で5分」のように、活動を区切って順番に進めるタイマー。今の活動・残り時間・次の活動・声の大きさを大きく映し、切りかわりでチャイム。延長・一時停止・とばすもワンタップ。よく使う流れは保存できます。",
+  "id": "/thinking-time/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0d9488",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
